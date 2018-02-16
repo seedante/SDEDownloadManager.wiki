@@ -1,5 +1,5 @@
 
-##CocoaPods
+## CocoaPods
 
 Use `pod init` command in Terminal to create a file named "Podfile" if there's no such file in your Xcode project directory. If pod is not installed on your mac, use `sudo gem install cocoapods` command to install it.
 
@@ -35,7 +35,7 @@ Guides to specify library version in pod: [Specifying pod versions](https://guid
 
 Note: library version in repo is unique, it's not relevant to the branch, so you can't specify branch and version together.
 
-##Carthage
+## Carthage
 
 CocoaPods does everything for you but it changes project structure, try Carthage if you don't want that. Carthage just fetch binary framework file for you, and leave you to integrate the framework file into your project.
 
@@ -86,7 +86,7 @@ The following is optional: add the path to the framework under "Output Files", w
 
     $(BUILT_PRODUCTS_DIR)/$(FRAMEWORKS_FOLDER_PATH)/SDEDownloadManager.framework
  
-##Manual Install
+## Manual Install
 
 CocoaPods or Carthage have many advantages, but, anyway, you just want to add this framework manually. A regular way is adding SDEDownloadManager as embedded framework. 
 
