@@ -22,18 +22,17 @@ Then, run the following command:
 The latest `SDEDownloadManager` will be integrated into your project.
 Then, open "App.xcworkspace" instead of "App.xcodeproj" when building your project.
     
-
-If there are other branches in the future, here is the syntax to specify branch:
+If there are other branches in the future, here is the syntax to specify branch, it will download latest commit in that branch:
  
     pod 'SDEDownloadManager', :branch => 'BranchName'
 
-Maybe you want to specify library version, here is the syntax to specify version:
+Maybe you want to specify library version, here is the syntax to specify version with tag:
 
     pod 'SDEDownloadManager', '0.9.0'
- 
-Guides to specify library version in pod: [Specifying pod versions](https://guides.cocoapods.org/using/the-podfile.html#specifying-pod-versions). 
 
-Note: library version in repo is unique, it's not relevant to the branch, so you can't specify branch and version together.
+pod also support to specify library version with commit id. More details about specifying library version in pod: [Specifying pod versions](https://guides.cocoapods.org/using/the-podfile.html#specifying-pod-versions). 
+
+Maybe you want to specify library version by combining branch with, one of tag or commit, that's meaningless. If you do it, pod always download latest commit in that branch, tag or commit is ignored. Just specify one of branch, tag and commit.
 
 ## Carthage
 
@@ -66,9 +65,6 @@ Maybe you want to specify library version, here is the syntax to specify version
     github "seedante/SDEDownloadManager" == 0.9.0
     
 Guide to specify library version in Carthage: [Version requirement](https://github.com/Carthage/Carthage/blob/master/Documentation/Artifacts.md#version-requirement). 
-
-Note: library version in repo is unique, it's not relevant to the branch, so you can't specify branch and version together.
-
 
 ### Step 2
 
