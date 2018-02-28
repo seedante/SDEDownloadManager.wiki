@@ -24,7 +24,7 @@ Then, open "App.xcworkspace" instead of "App.xcodeproj" when building your proje
     
 If there are other branches in the future, here is the syntax to specify branch, it will download latest commit in that branch:
  
-    pod 'SDEDownloadManager', :branch => 'BranchName'
+    pod 'SDEDownloadManager', :git => 'https://github.com/seedante/SDEDownloadManager.git', :branch => 'BranchName'
 
 Maybe you want to specify library version, here is the syntax to specify version with tag:
 
@@ -56,15 +56,21 @@ Then, run the following command in Terminal to build the latest SDEDownloadManag
 
     $ carthage update
 
-If there are other branches in the future, here is syntax to specify branch:
+If there are other branches in the future, here is syntax to specify branch, it will download the latest commit in the branch:
 
     github "seedante/SDEDownloadManager" "BranchName"
     
-Maybe you want to specify library version, here is the syntax to specify version:
+Maybe you want to specify library version, here is the syntax to specify version with tag:
 
     github "seedante/SDEDownloadManager" == 0.9.0
     
-Guide to specify library version in Carthage: [Version requirement](https://github.com/Carthage/Carthage/blob/master/Documentation/Artifacts.md#version-requirement). 
+Guide to specify library version with tag in Carthage: [Version requirement](https://github.com/Carthage/Carthage/blob/master/Documentation/Artifacts.md#version-requirement). 
+
+Although it's not mentioned in the document, Carthage also support to specify library version with commit id like this:
+
+    github "seedante/SDEDownloadManager" "5b0d194" 
+
+Like pod, just use one of branch, tag, and commit.
 
 ### Step 2
 
